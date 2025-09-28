@@ -1,0 +1,12 @@
+def save_note(filename, text):
+    with open(filename, "a") as file:
+        file.write(f"- {text}\n")
+
+if __name__ == "__main__":
+    print("📝 Markdown Notes App")
+    while True:
+        note = input("Enter a note (or 'exit' to quit): ")
+        if note.lower() == "exit":
+            break
+        save_note("notes.md", note)
+        print("Note saved!")
